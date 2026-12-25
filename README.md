@@ -1,16 +1,17 @@
-## Hi there 👋
+# Morning, I'm LuckyDune29
 
-<!--
-**LuckyDune29/LuckyDune29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Terminal dweller.
 
-Here are some ideas to get you started:
+> Hey all, I'm a mobile developer. Conversational Swedish. Mostly Go & PostgreSQL. Loves notebooks and mechanical keyboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`TypeScript & React` · `SQL & PostgreSQL` · `Java & Kotlin` · `C & Linux` · `Rust & Linux`.
+
+**What are you working on right now?**
+Learning Haskell and OCaml; Exploring automation; Around Monterrey Mexico.
+
+**What are you interested in?**
+Mostly open source, Linux and clean code.
+
+**What do you do?**
+I'm a programmer. Making bits behave. Based in Monterrey Mexico.
